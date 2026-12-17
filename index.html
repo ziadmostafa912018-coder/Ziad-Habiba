@@ -130,7 +130,7 @@ footer .script{font-size:44px}
 
 <script>
 (function(){
-var MUSIC=""; // ضع هنا الأغنية بصيغة data:audio/mp3;base64,...
+var MUSIC="v09044g40000cpe6d3nog65j28ihjq40.mp3";
 var env=document.getElementById('env'),mus=document.getElementById('mus'),au=null;
 if(MUSIC){au=new Audio(MUSIC);au.loop=true;mus.style.display='block';}
 function petals(){for(var i=0;i<16;i++){var p=document.createElement('div');p.className='petal';p.style.left=Math.random()*100+'vw';p.style.setProperty('--dx',(Math.random()*120-60)+'px');p.style.animationDuration=(7+Math.random()*7)+'s';p.style.animationDelay=(Math.random()*4)+'s';document.body.appendChild(p);setTimeout(function(q){q.remove()}.bind(null,p),16000)}}
